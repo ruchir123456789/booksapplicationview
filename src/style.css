@@ -1,0 +1,60 @@
+.App{
+    height: 100vh;
+    padding: 0px 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.books{
+    display: flex;
+}
+.book{
+    flex: 1;
+    /* min-width: 10vw; */
+
+}
+img{
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  background-color: rgb(226, 173, 104);  
+}
+
+.delete{
+    border: none;
+    padding: 3px 6px;
+    background-color: white;
+    cursor: pointer;
+    border: 1px solid rgb(225, 213, 213);
+    color: rgb(255, 128, 128);
+}
+.update{
+    border: none;
+    padding: 3px 6px;
+    background-color: white;
+    cursor: pointer;
+    border: 1px solid rgb(225, 213, 213);
+    color: rgb(128, 206, 255);
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+/* input{
+    width: 250px;
+    padding: 10px;
+    border: 1px solid grey;
+} */
+
+/* .formButton{
+    border: none;
+    padding: 10px;
+    background-color:rgb(251, 92, 24);
+    color: white;
+    font-weight:bold;
+    cursor:pointer
+} */
